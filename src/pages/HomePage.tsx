@@ -7,7 +7,7 @@ import { ProductCardSkeleton } from "../components/ui/Skeleton";
 import productsData from "../data/products.json";
 import type { Product } from "../types";
 
-const typedProducts: Product[] = productsData as Product[];
+const typedProducts: Product[] = productsData as unknown as Product[];
 
 const categories = [
   { name: "All", icon: "✨" },

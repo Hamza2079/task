@@ -16,7 +16,7 @@ import { formatCurrency } from "../utils";
 import productsData from "../data/products.json";
 import type { Product } from "../types";
 
-const typedProducts: Product[] = productsData as Product[];
+const typedProducts: Product[] = productsData as unknown as Product[];
 
 export default function ProductDetailsPage() {
   const { id } = useParams<{ id: string }>();
