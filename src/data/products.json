@@ -1,0 +1,354 @@
+[
+  {
+    "id": "air-pulse-pro",
+    "name": "Air Pulse Pro",
+    "brand": "ShopVibe",
+    "category": "Sneakers",
+    "description": "Engineered for peak performance, the Air Pulse Pro features responsive cushioning and a breathable knit upper. The lightweight sole provides exceptional energy return with every stride, making it perfect for both daily training and casual wear.",
+    "price": 129.99,
+    "rating": 4.8,
+    "reviewCount": 2453,
+    "colors": [
+      { "name": "Midnight Black", "hex": "#1A1A2E" },
+      { "name": "Pure White", "hex": "#F5F5F5" },
+      { "name": "Coral Red", "hex": "#FF6B6B" }
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "images": {
+      "Midnight Black": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Pure White": [
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Coral Red": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["best-seller", "performance"],
+    "inStock": true,
+    "isFeatured": true,
+    "isNew": false
+  },
+  {
+    "id": "urban-walker",
+    "name": "Urban Walker",
+    "brand": "ShopVibe",
+    "category": "Sneakers",
+    "description": "The Urban Walker combines timeless style with all-day comfort. Its premium canvas upper and cushioned insole make it the perfect companion for city explorations and weekend adventures.",
+    "price": 89.99,
+    "originalPrice": 109.99,
+    "discount": 18,
+    "rating": 4.6,
+    "reviewCount": 1827,
+    "colors": [
+      { "name": "Classic White", "hex": "#F5F5F5" },
+      { "name": "Navy Blue", "hex": "#1B365D" },
+      { "name": "Forest Green", "hex": "#2D5A27" }
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12"],
+    "images": {
+      "Classic White": [
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Navy Blue": [
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Forest Green": [
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["casual", "comfort"],
+    "inStock": true,
+    "isFeatured": true,
+    "isNew": false
+  },
+  {
+    "id": "tech-fleece-hoodie",
+    "name": "Tech Fleece Hoodie",
+    "brand": "ShopVibe",
+    "category": "Apparel",
+    "description": "Stay warm without the bulk. The Tech Fleece Hoodie features innovative fabric technology that traps heat while remaining breathable. With a modern slim fit and minimalist design, it's the ultimate layering piece.",
+    "price": 59.99,
+    "rating": 4.5,
+    "reviewCount": 3102,
+    "colors": [
+      { "name": "Heather Gray", "hex": "#B0B0B0" },
+      { "name": "Midnight Black", "hex": "#1A1A1A" },
+      { "name": "Burgundy", "hex": "#800020" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "images": {
+      "Heather Gray": [
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Midnight Black": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Burgundy": [
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["warm", "modern"],
+    "inStock": true,
+    "isFeatured": false,
+    "isNew": true
+  },
+  {
+    "id": "classic-denim-jacket",
+    "name": "Classic Denim Jacket",
+    "brand": "ShopVibe",
+    "category": "Apparel",
+    "description": "A timeless wardrobe essential reimagined. This classic denim jacket features a tailored fit, brass hardware, and just the right amount of stretch for all-day comfort. Pairs perfectly with any outfit.",
+    "price": 89.99,
+    "originalPrice": 119.99,
+    "discount": 25,
+    "rating": 4.7,
+    "reviewCount": 1589,
+    "colors": [
+      { "name": "Light Wash", "hex": "#6B8FA3" },
+      { "name": "Dark Indigo", "hex": "#1B3A5C" }
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "images": {
+      "Light Wash": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Dark Indigo": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["classic", "timeless"],
+    "inStock": true,
+    "isFeatured": true,
+    "isNew": false
+  },
+  {
+    "id": "aviator-pro",
+    "name": "Aviator Pro",
+    "brand": "ShopVibe",
+    "category": "Accessories",
+    "description": "Elevate your look with the Aviator Pro sunglasses. Featuring polarized UV400 lenses and a lightweight titanium frame, these sunglasses offer superior eye protection and timeless style.",
+    "price": 149.99,
+    "rating": 4.4,
+    "reviewCount": 876,
+    "colors": [
+      { "name": "Gold Frame", "hex": "#D4AF37" },
+      { "name": "Black Frame", "hex": "#1A1A1A" }
+    ],
+    "sizes": ["One Size"],
+    "images": {
+      "Gold Frame": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1508296695146-257a814070b4?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Black Frame": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1508296695146-257a814070b4?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "inStock": true,
+    "isFeatured": false,
+    "isNew": false
+  },
+  {
+    "id": "leather-weekender",
+    "name": "Leather Weekender",
+    "brand": "ShopVibe",
+    "category": "Accessories",
+    "description": "Handcrafted from full-grain leather, the Weekender bag is built for getaways. With a spacious main compartment, padded laptop sleeve, and premium brass zippers, it's the perfect blend of style and function.",
+    "price": 199.99,
+    "originalPrice": 259.99,
+    "discount": 23,
+    "rating": 4.9,
+    "reviewCount": 654,
+    "colors": [
+      { "name": "Cognac Brown", "hex": "#9A6B4E" },
+      { "name": "Midnight Black", "hex": "#1A1A1A" }
+    ],
+    "sizes": ["One Size"],
+    "images": {
+      "Cognac Brown": [
+        "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Midnight Black": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["premium", "travel"],
+    "inStock": true,
+    "isFeatured": true,
+    "isNew": false
+  },
+  {
+    "id": "chrono-sport",
+    "name": "Chrono Sport",
+    "brand": "ShopVibe",
+    "category": "Electronics",
+    "description": "The Chrono Sport smartwatch combines cutting-edge health monitoring with elegant design. Track your workouts, monitor your heart rate, and stay connected with notifications — all while looking your best.",
+    "price": 249.99,
+    "rating": 4.6,
+    "reviewCount": 2034,
+    "colors": [
+      { "name": "Silver", "hex": "#C0C0C0" },
+      { "name": "Rose Gold", "hex": "#B76E79" },
+      { "name": "Midnight", "hex": "#1A1A2E" }
+    ],
+    "sizes": ["One Size"],
+    "images": {
+      "Silver": [
+        "https://images.unsplash.com/photo-1546868871-af0de0ae72dd?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Rose Gold": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1546868871-af0de0ae72dd?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Midnight": [
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1546868871-af0de0ae72dd?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["smart", "fitness"],
+    "inStock": true,
+    "isFeatured": true,
+    "isNew": true
+  },
+  {
+    "id": "sonic-buds-pro",
+    "name": "Sonic Buds Pro",
+    "brand": "ShopVibe",
+    "category": "Electronics",
+    "description": "Immerse yourself in rich, high-fidelity sound with the Sonic Buds Pro. Featuring active noise cancellation, 8-hour battery life, and a comfortable ergonomic fit, these earbuds are your perfect audio companion.",
+    "price": 79.99,
+    "originalPrice": 99.99,
+    "discount": 20,
+    "rating": 4.3,
+    "reviewCount": 4521,
+    "colors": [
+      { "name": "Pure White", "hex": "#F5F5F5" },
+      { "name": "Midnight Black", "hex": "#1A1A1A" }
+    ],
+    "sizes": ["One Size"],
+    "images": {
+      "Pure White": [
+        "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Midnight Black": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["audio", "wireless"],
+    "inStock": true,
+    "isFeatured": false,
+    "isNew": true
+  },
+  {
+    "id": "cloud-slip-ons",
+    "name": "Cloud Slip-Ons",
+    "brand": "ShopVibe",
+    "category": "Sneakers",
+    "description": "Step into comfort with Cloud Slip-Ons. The memory foam insole molds to your foot, while the flexible knit upper moves with you. Easy to slip on and even easier to love.",
+    "price": 74.99,
+    "rating": 4.2,
+    "reviewCount": 987,
+    "colors": [
+      { "name": "Sand Beige", "hex": "#E8D5B7" },
+      { "name": "Slate Gray", "hex": "#708090" },
+      { "name": "Blush Pink", "hex": "#DEB3A7" }
+    ],
+    "sizes": ["6", "7", "8", "9", "10", "11"],
+    "images": {
+      "Sand Beige": [
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Slate Gray": [
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Blush Pink": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "inStock": true,
+    "isFeatured": false,
+    "isNew": true
+  },
+  {
+    "id": "trail-blazer-x",
+    "name": "Trail Blazer X",
+    "brand": "ShopVibe",
+    "category": "Sneakers",
+    "description": "Conquer any terrain with the Trail Blazer X. Built with a rugged Vibram outsole, waterproof membrane, and reinforced toe cap, these hiking boots provide unmatched durability and traction on the trail.",
+    "price": 159.99,
+    "rating": 4.7,
+    "reviewCount": 1234,
+    "colors": [
+      { "name": "Olive Green", "hex": "#4A5D23" },
+      { "name": "Rust Brown", "hex": "#8B4513" },
+      { "name": "Midnight", "hex": "#1A1A2E" }
+    ],
+    "sizes": ["7", "8", "9", "10", "11", "12", "13"],
+    "images": {
+      "Olive Green": [
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Rust Brown": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format"
+      ],
+      "Midnight": [
+        "https://images.unsplash.com/photo-1560343090-f0409e2b15d1?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=600&fit=crop&auto=format",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop&auto=format"
+      ]
+    },
+    "tags": ["outdoor", "durable"],
+    "inStock": true,
+    "isFeatured": true,
+    "isNew": false
+  }
+]
